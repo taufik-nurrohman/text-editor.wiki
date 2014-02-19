@@ -11,7 +11,7 @@ Then include the library after it to start the initiation:
     ...
     <script src="js/library.js"></script>
 
-Create some function with the [available method](#draft):
+Create some function with the [available method](Methods "Methods"):
 
     ...
     <script>
@@ -34,7 +34,7 @@ Create some function with the [available method](#draft):
     };
 
     // Functioning the underline button
-    myButton.italic.onclick = function() {
+    myButton.underline.onclick = function() {
         myEditor.wrap('<u>', '</u>');
     };
 
