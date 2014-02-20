@@ -18,6 +18,14 @@
 
     alert(data.end);
 
+##### Getting All Available Text Before Selected Text
+
+    alert(data.before);
+
+##### Getting All Available Text After Selected Text
+
+    alert(data.after);
+
 #### Select Portion of Text Indirectly (Without Select Event)
 
     // Example => start: 7, end: 26
