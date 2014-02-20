@@ -1,1 +1,1 @@
-Welcome to the simple-text-editor-library wiki!
+Welcome to the **simple-text-editor-library** wiki!
