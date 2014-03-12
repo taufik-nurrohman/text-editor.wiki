@@ -2,6 +2,14 @@
 
     var myEditor = new Editor(elem); // `elem` refer to a textarea element
 
+#### Getting the Text Area Element
+
+    var foo = myEditor.area; // return the textarea element
+
+    foo.onkeydown = function() {
+        // do something...
+    };
+
 #### Getting the Selected Text Data
 
     var data = myEditor.selection();
@@ -71,3 +79,7 @@
 
     alert(historyData.selectionStart); // Get the history selection start
     alert(historyData.selectionEnd); // Get the history selection end
+
+#### Update the History Data
+
+    myEditor.updateHistory();
