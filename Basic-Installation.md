@@ -1,3 +1,11 @@
+### Online Demos
+
+* https://rawgithub.com/tovic/simple-text-editor-library/master/html-text-editor.html
+* https://rawgithub.com/tovic/simple-text-editor-library/master/markdown-text-editor.html
+* https://rawgithub.com/tovic/simple-text-editor-library/master/test.html
+
+### Instructions
+
 Create a textarea element with some buttons:
 
     <textarea id="text-editor"></textarea>
