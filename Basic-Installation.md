@@ -5,6 +5,7 @@
 * http://rawgithub.com/tovic/simple-text-editor-library/master/markdown-text-editor.html
 * http://rawgithub.com/tovic/simple-text-editor-library/master/toggle-wrapping.html
 * http://rawgithub.com/tovic/simple-text-editor-library/master/custom-prompt.html
+* http://rawgithub.com/tovic/simple-text-editor-library/master/auto-close-and-indent.html
 
 ### Instructions
 
