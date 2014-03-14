@@ -1,8 +1,10 @@
 ### Online Demos
 
-* https://rawgithub.com/tovic/simple-text-editor-library/master/html-text-editor.html
-* https://rawgithub.com/tovic/simple-text-editor-library/master/markdown-text-editor.html
-* https://rawgithub.com/tovic/simple-text-editor-library/master/test.html
+* http://rawgithub.com/tovic/simple-text-editor-library/master/test.html
+* http://rawgithub.com/tovic/simple-text-editor-library/master/html-text-editor.html
+* http://rawgithub.com/tovic/simple-text-editor-library/master/markdown-text-editor.html
+* http://rawgithub.com/tovic/simple-text-editor-library/master/toggle-wrapping.html
+* http://rawgithub.com/tovic/simple-text-editor-library/master/custom-prompt.html
 
 ### Instructions
 
