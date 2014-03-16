@@ -6,6 +6,7 @@
 * http://rawgithub.com/tovic/simple-text-editor-library/master/toggle-wrapping.html
 * http://rawgithub.com/tovic/simple-text-editor-library/master/custom-prompt.html
 * http://rawgithub.com/tovic/simple-text-editor-library/master/auto-close-and-indent.html
+* http://rawgithub.com/tovic/simple-text-editor-library/master/like-codemirror.html
 
 ### Instructions
 
