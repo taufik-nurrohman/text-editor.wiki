@@ -1,125 +1,174 @@
 ### Initiation
 
-``` .javascript
-var myEditor = new Editor(elem); // `elem` refer to a textarea element
-```
+~~~ .javascript
+var myEditor = new Editor(elem); // `elem` refers to a `<textarea>` element
+~~~
 
 #### Getting the Text Area Element
 
-``` .javascript
-var foo = myEditor.area; // return the textarea element
+~~~ .javascript
+var foo = myEditor.area; // return the `<textarea>` element
 
 foo.onkeydown = function() {
     // do something...
 };
-```
+~~~
 
 #### Getting the Selected Text Data
 
-``` .javascript
+~~~ .javascript
 var data = myEditor.selection();
-```
+~~~
 
 ##### Getting the Selected Text String
 
-``` .javascript
+~~~ .javascript
 alert(data.value);
-```
+~~~
 
 ##### Getting the Selected Text Selection Start
 
-``` .javascript
+~~~ .javascript
 alert(data.start);
-```
+~~~
 
 ##### Getting the Selected Text Selection End
 
-``` .javascript
+~~~ .javascript
 alert(data.end);
-```
+~~~
 
 ##### Getting All Available Text Before Selected Text
 
-``` .javascript
+~~~ .javascript
 alert(data.before);
-```
+~~~
 
 ##### Getting All Available Text After Selected Text
 
-``` .javascript
+~~~ .javascript
 alert(data.after);
-```
+~~~
 
-#### Select Portion of Text Indirectly (Without Select Event)
+#### Select Portion of Text Indirectly (Without `select` Event)
 
-``` .javascript
+~~~ .javascript
 // Example => start: 7, end: 26
 myEditor.select(7, 26);
-```
+~~~
+
+#### Move Caret Position
+
+~~~ .javascript
+// Shortcut for `myEditor.select(7, 7)`
+myEditor.select(7);
+~~~
 
 #### Replace Portion of Selected Text with Something
 
-``` .javascript
-myEditor.replace(/foo/g, "bar");
-```
+~~~ .javascript
+myEditor.replace(/foo/g, 'bar');
+~~~
 
 #### Replace Selected Text with Something/Insert Something After Cursor
 
-``` .javascript
+~~~ .javascript
 myEditor.insert('Hello!');
-```
+~~~
 
 #### Wrap Selected Text with Something
 
-``` .javascript
+~~~ .javascript
 myEditor.wrap('<strong>', '</strong>');
-```
+~~~
 
 #### Indent Selected Text with Something
 
-``` .javascript
+~~~ .javascript
 myEditor.indent('\t');
-```
+~~~
 
 #### Outdent Selected Text from Something
 
-``` .javascript
+~~~ .javascript
 myEditor.outdent('\t');
-```
+~~~
 
 #### Undo from Previous Action
 
-``` .javascript
+~~~ .javascript
 myEditor.undo();
-```
+~~~
 
 #### Redo from Previous Undo
 
-``` .javascript
+~~~ .javascript
 myEditor.redo();
-```
+~~~
 
 #### Call the Available History Data
 
-``` .javascript
-var historyData = myEditor.callHistory(2); // `2` refer to history index
-```
+~~~ .javascript
+var historyData = myEditor.callHistory(2); // `2` refers to history index
+~~~
 
 ##### Call the History Value
 
-``` .javascript
+~~~ .javascript
 alert(historyData.value); // Get the history value
-```
+~~~
 
 ##### Call the History Selection Text
 
-``` .javascript
+~~~ .javascript
 alert(historyData.selectionStart); // Get the history selection start
 alert(historyData.selectionEnd); // Get the history selection end
-```
+~~~
 
 #### Update the History Data
 
-``` .javascript
+~~~ .javascript
 myEditor.updateHistory();
-```
+~~~
+
+#### Callback
+
+~~~ .javascript
+myEditor.select(7, 26, function() {
+    alert('Selected!');
+});
+
+myEditor.select(7, function() {
+    alert('Moved!');
+});
+~~~
+
+~~~ .javascript
+myEditor.replace(/foo/g, 'bar', function() {
+    alert('Replaced!');
+});
+~~~
+
+~~~ .javascript
+myEditor.insert('Hello!', function() {
+    alert('Inserted!');
+});
+~~~
+
+~~~ .javascript
+myEditor.wrap('<strong>', '</strong>', function() {
+    alert('Wrapped!');
+});
+~~~
+
+~~~ .javascript
+myEditor.indent('\t', function() {
+    alert('Indented!');
+});
+~~~
+
+~~~ .javascript
+myEditor.outdent('\t', function() {
+    alert('Outdented!');
+});
+~~~
