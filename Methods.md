@@ -14,6 +14,22 @@ foo.onkeydown = function() {
 };
 ~~~
 
+#### Getting User Key Input Value
+
+~~~ .javascript
+foo.onkeydown = function(e) {
+    alert(myEditor.key(e));
+};
+~~~
+
+##### Check User Key Input Value
+
+~~~ .javascript
+foo.onkeydown = function(e) {
+    alert(myEditor.key(e, 'f')); // is it `F` ?
+};
+~~~
+
 #### Getting the Selected Text Data
 
 ~~~ .javascript
