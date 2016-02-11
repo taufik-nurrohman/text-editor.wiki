@@ -64,6 +64,12 @@ myEditor.select(7, 26);
 myEditor.select(7);
 ~~~
 
+#### Select Previous Selection After Blur Event
+
+~~~ .javascript
+myEditor.select();
+~~~
+
 #### Replace Portion of Selected Text with Something
 
 ~~~ .javascript
@@ -118,11 +124,11 @@ var historyData = myEditor.callHistory(2); // `2` refers to history index
 alert(historyData.value); // Get the history value
 ~~~
 
-##### Call the History Selection Text
+##### Call the Selection Position History
 
 ~~~ .javascript
-alert(historyData.selectionStart); // Get the history selection start
-alert(historyData.selectionEnd); // Get the history selection end
+alert(historyData.start); // Get the selection start history
+alert(historyData.send); // Get the selection end history
 ~~~
 
 #### Update the History Data
@@ -141,6 +147,9 @@ myEditor.select(7, 26, function() {
 myEditor.select(7, function() {
     alert('Moved!');
 });
+
+myEditor.select(7, true); // shortcut for `myEditor.select(7, function() { myEditor.updateHistory() })`
+myEditor.select(7, 21, true); // shortcut for `myEditor.select(7, 21, function() { myEditor.updateHistory() })`
 ~~~
 
 ~~~ .javascript
