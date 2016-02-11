@@ -1,13 +1,13 @@
 ### Online Demos
 
-* http://rawgit.com/tovic/simple-text-editor-library/master/test.html
-* http://rawgit.com/tovic/simple-text-editor-library/master/html-text-editor.html
-* http://rawgit.com/tovic/simple-text-editor-library/master/markdown-text-editor.html
-* http://rawgit.com/tovic/simple-text-editor-library/master/toggle-wrapping.html
-* http://rawgit.com/tovic/simple-text-editor-library/master/custom-prompt.html
-* http://rawgit.com/tovic/simple-text-editor-library/master/auto-close-and-indent.html
-* http://rawgit.com/tovic/simple-text-editor-library/master/like-codemirror.html
-* http://rawgit.com/tovic/simple-text-editor-library/master/automatic-markdown-list-increment.html
+* https://rawgit.com/tovic/simple-text-editor-library/master/examples/test.html
+* https://rawgit.com/tovic/simple-text-editor-library/master/examples/html-text-editor.html
+* https://rawgit.com/tovic/simple-text-editor-library/master/examples/markdown-text-editor.html
+* https://rawgit.com/tovic/simple-text-editor-library/master/examples/toggle.html
+* https://rawgit.com/tovic/simple-text-editor-library/master/examples/custom-prompt.html
+* https://rawgit.com/tovic/simple-text-editor-library/master/examples/auto-close-and-indent.html
+* https://rawgit.com/tovic/simple-text-editor-library/master/examples/like-codemirror.html
+* https://rawgit.com/tovic/simple-text-editor-library/master/examples/auto-list-increment.html
 
 ### Instructions
 
@@ -21,19 +21,18 @@ Create a textarea element with some buttons:
 <button id="button-underline"><u>U</u></button>
 ```
 
-Then include the library after it to start the initiation:
+Then include the editor library after it to start the initiation:
 
 ``` .html
 ...
-<script src="js/library.js"></script>
+<script src="js/editor.js"></script>
 ```
 
 Create some function with the [available method](Methods "Methods"):
 
-``` .html
+~~~ .html
 ...
 <script>
-    
 var myEditor = new Editor(document.getElementById('text-editor'));
 var myButton = {
     bold: document.getElementById('button-bold'),
@@ -57,4 +56,4 @@ myButton.underline.onclick = function() {
 };
 
 </script>
-```
+~~~
