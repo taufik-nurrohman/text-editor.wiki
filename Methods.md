@@ -57,14 +57,14 @@ alert(data.after);
 myEditor.select(7, 26);
 ~~~
 
-#### Move Caret Position
+##### Move Caret Position
 
 ~~~ .javascript
 // Shortcut for `myEditor.select(7, 7)`
 myEditor.select(7);
 ~~~
 
-#### Select Previous Selection After Blur Event
+##### Select Previous Selection After Blur Event
 
 ~~~ .javascript
 myEditor.select();
@@ -128,7 +128,7 @@ alert(historyData.value); // Get the history value
 
 ~~~ .javascript
 alert(historyData.start); // Get the selection start history
-alert(historyData.send); // Get the selection end history
+alert(historyData.end); // Get the selection end history
 ~~~
 
 #### Update the History Data
