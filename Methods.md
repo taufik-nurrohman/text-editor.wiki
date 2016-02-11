@@ -4,7 +4,7 @@
 var myEditor = new Editor(elem); // `elem` refers to a `<textarea>` element
 ~~~
 
-#### Getting the Text Area Element
+#### Get Text Area Element
 
 ~~~ .javascript
 var foo = myEditor.area; // return the `<textarea>` element
@@ -14,7 +14,7 @@ foo.onkeydown = function() {
 };
 ~~~
 
-#### Getting User Key Input Value
+#### Get User Key Input Value
 
 ~~~ .javascript
 foo.onkeydown = function(e) {
@@ -30,37 +30,37 @@ foo.onkeydown = function(e) {
 };
 ~~~
 
-#### Getting the Selected Text Data
+#### Get Selected Text Data
 
 ~~~ .javascript
 var data = myEditor.selection();
 ~~~
 
-##### Getting the Selected Text String
+##### Get Selected Text String
 
 ~~~ .javascript
 alert(data.value);
 ~~~
 
-##### Getting the Selected Text Selection Start
+##### Get Selected Text Selection Start
 
 ~~~ .javascript
 alert(data.start);
 ~~~
 
-##### Getting the Selected Text Selection End
+##### Get Selected Text Selection End
 
 ~~~ .javascript
 alert(data.end);
 ~~~
 
-##### Getting All Available Text Before Selected Text
+##### Get All Available Text Before Selected Text
 
 ~~~ .javascript
 alert(data.before);
 ~~~
 
-##### Getting All Available Text After Selected Text
+##### Get All Available Text After Selected Text
 
 ~~~ .javascript
 alert(data.after);
@@ -80,7 +80,7 @@ myEditor.select(7, 26);
 myEditor.select(7);
 ~~~
 
-##### Select Previous Selection After Blur Event
+##### Re&ndash;Select
 
 ~~~ .javascript
 myEditor.select();
@@ -128,26 +128,26 @@ myEditor.undo();
 myEditor.redo();
 ~~~
 
-#### Call the Available History Data
+#### Call History Data
 
 ~~~ .javascript
 var historyData = myEditor.callHistory(2); // `2` refers to history index
 ~~~
 
-##### Call the History Value
+##### Get History Value
 
 ~~~ .javascript
 alert(historyData.value); // Get the history value
 ~~~
 
-##### Call the Selection Position History
+##### Get Selection Position History
 
 ~~~ .javascript
 alert(historyData.start); // Get the selection start history
 alert(historyData.end); // Get the selection end history
 ~~~
 
-#### Update the History Data
+#### Update History Data
 
 ~~~ .javascript
 myEditor.updateHistory();
