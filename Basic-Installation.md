@@ -1,13 +1,13 @@
 ### Online Demos
 
-* https://rawgit.com/tovic/simple-text-editor-library/master/examples/test.html
-* https://rawgit.com/tovic/simple-text-editor-library/master/examples/html-text-editor.html
-* https://rawgit.com/tovic/simple-text-editor-library/master/examples/markdown-text-editor.html
-* https://rawgit.com/tovic/simple-text-editor-library/master/examples/toggle.html
-* https://rawgit.com/tovic/simple-text-editor-library/master/examples/custom-prompt.html
-* https://rawgit.com/tovic/simple-text-editor-library/master/examples/auto-close-and-indent.html
-* https://rawgit.com/tovic/simple-text-editor-library/master/examples/like-codemirror.html
-* https://rawgit.com/tovic/simple-text-editor-library/master/examples/auto-list-increment.html
+* https://rawgit.com/tovic/text-editor/v1.x.x/examples/test.html
+* https://rawgit.com/tovic/text-editor/v1.x.x/examples/html-text-editor.html
+* https://rawgit.com/tovic/text-editor/v1.x.x/examples/markdown-text-editor.html
+* https://rawgit.com/tovic/text-editor/v1.x.x/examples/toggle.html
+* https://rawgit.com/tovic/text-editor/v1.x.x/examples/custom-prompt.html
+* https://rawgit.com/tovic/text-editor/v1.x.x/examples/auto-close-and-indent.html
+* https://rawgit.com/tovic/text-editor/v1.x.x/examples/like-codemirror.html
+* https://rawgit.com/tovic/text-editor/v1.x.x/examples/auto-list-increment.html
 
 ### Instructions
 
